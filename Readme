@@ -1,0 +1,21 @@
+python -m venv venv
+
+venv\Scripts\activate      # Windows
+
+Acesse o link oficial:
+Microsoft C++ Build Tools
+https://visualstudio.microsoft.com/visual-cpp-build-tools/
+Baixe e execute o instalador.
+Durante a instalação, selecione a carga de trabalho "Desktop development with C++" e marque as opções:
+MSVC v142 e v141 - VS 2022 C++ x64/x86 build tools
+Windows 10 SDK (ou Windows 11 SDK)
+C++ CMake tools for Windows (opcional, mas útil)
+Conclua a instalação e reinicie o terminal.
+
+
+pip install -r requirements.txt
+
+
+python treino.py
+python visual.py
+python melhor.py
